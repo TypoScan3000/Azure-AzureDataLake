@@ -40,7 +40,7 @@ portal
 -   Pick a Location (Region) to use. All the Data Lake services should be in the
     same location. The Azure Data Factory account can be in any region
 
--   You can choose any Azure Resource Group that you want. It won’t affect the
+-   You can choose any Azure Resource Group that you want. It won’t affect
     how the labs are done. We recommend using one like ....
 
     "username_adl_hol"
@@ -84,7 +84,7 @@ Go to http://portal.azure.com
 
 -   Click **Create**
 
-### Step 3: Create a Azure Data Factory Account
+### Step 3: Create an Azure Data Factory Account
 
 -   Click **New \> Data + Analytics \> Data Factory**
 

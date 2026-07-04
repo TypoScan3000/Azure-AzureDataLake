@@ -4,7 +4,7 @@
 
 Previously, we had account level access control for ADLS. In this release, we give users granular control over the access list for individual folders and files. Simply browse to the folder or file you want to set the access control on and click on the "Access" command.
 
-For greater compatilibity with HDFS, we've implemented the full POSIX ACL system. More details can be found in the blog post [here](https://blogs.msdn.microsoft.com/azuredatalake/2016/07/31/introducing-file-and-folder-acls-for-azure-data-lake-store/)
+For greater compatibility with HDFS, we've implemented the full POSIX ACL system. More details can be found in the blog post [here](https://blogs.msdn.microsoft.com/azuredatalake/2016/07/31/introducing-file-and-folder-acls-for-azure-data-lake-store/)
 
 ## Securing Catalogs and Databases in Azure Data Lake Analytics
 
@@ -23,5 +23,5 @@ To manage permissions on a Catalog/Database:
 
 ## Simplified adding a new user to Azure Data Lake Analytics
 
-With the increased in control over Catalog, Database, Folder, and File access, additional steps are required to give access to the dependencies ADLA needs to submit a job. We added an "Add New User" wizard in Azure Data Lake Analytics to automate the process needed to add a new user to submit a job.
+With the increase in control over Catalog, Database, Folder, and File access, additional steps are required to give access to the dependencies ADLA needs to submit a job. We added an "Add New User" wizard in Azure Data Lake Analytics to automate the process needed to add a new user to submit a job.
 To run the wizard, simply click on the "Add User Wizard" button in the ADLA overview.

@@ -37,7 +37,7 @@ Reading a log from a U-SQL Script
 
  
 
-To use the Extractors, you U-SQL script will need to have these statements and
+To use the Extractors, you U-SQL script will need to have these statements at
 the beginning:
 
  

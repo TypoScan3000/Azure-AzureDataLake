@@ -16,7 +16,7 @@ with this release and the requirement to add a predicate will be dropped:
 
 2. _A future release_ (probably before the GA release): U-SQL will remove `{col:*}` and will only support `{col}`.
 
-So please start to replace your {col:*} with {col}. Note that it is still good practise to add a predicate on such columns to reduce the number of processed files.
+So please start to replace your {col:*} with {col}. Note that it is still good practice to add a predicate on such columns to reduce the number of processed files.
 
 We will announce the future phase out on our blog/release notes.
 
@@ -27,13 +27,13 @@ As an aside: The `{*}` pattern is still supported for unnamed wildcards.
 #### Space encoding in file paths are fixed
 
 In previous releases, specifying paths with special characters such as spaces were causing the following problems:
-- Files paths with spaces were not found in file set specifications. 
+- File paths with spaces were not found in file set specifications. 
 - Some file locations would work with URI escaped paths but others would not.
 
 These issues have been fixed:
 - File Set wildcards will match file paths with special characters in file paths such as spaces and will expose 
 them in the virtual column unescaped, e.g. a virtual column pattern matching the file part "filename with spaces" 
-will now will show "filename with spaces". 
+will now show "filename with spaces". 
 - In order to specify spaces in file paths, the provided file path has to be specified with the standard 
 URL encoding for spaces: `%20`. For example, if you want to `EXTRACT` from a file "filename with spaces.csv" you write
 `FROM "filename%20with%20spaces.csv"`.
@@ -41,7 +41,7 @@ URL encoding for spaces: `%20`. For example, if you want to `EXTRACT` from a fil
 #### Data corruption due to non-determinism during writing into a U-SQL table is fixed
 
 Under some conditions such as a plan that contains vertices that write to a table and any other location (including another vertex, table or file), 
-and one of these vertices has to be rerun, there is a chance that the table meta data was not correctly updated. 
+and one of these vertices has to be rerun, there is a chance that the table metadata was not correctly updated. 
 This would manifest itself in corrupted, non-readable tables. With this release, this condition has been addressed.
 
 ## New U-SQL capabilities
@@ -61,7 +61,7 @@ Alter_Table_AddDrop_Column_Statement :=
 	( 'ADD' 'COLUMN' Column_Definition_List 
 	| 'DROP' 'COLUMN' Identifier_List  ).
 ````
-Adding or dropping a column from a table is a meta data operation only and its performance will not be impacted by the size of the table. If the added column is of a nullable type, existing rows will contain null in the added column, if the added column is of a not-nullable type, then the column will contain the type's default value (e.g., `0` for type `int`).
+Adding or dropping a column from a table is a metadata operation only and its performance will not be impacted by the size of the table. If the added column is of a nullable type, existing rows will contain null in the added column, if the added column is of a not-nullable type, then the column will contain the type's default value (e.g., `0` for type `int`).
 
 Examples:
 ````
@@ -102,7 +102,7 @@ Note that these declarations are not constant-foldable.
 #### U-SQL now supports a `USING` directive that allows shortening U-SQL custom code object references.
 
 The new `USING` directive is similar to the C# `using` directive in that it allows to shorten function, 
-type, extention methods, and UDO path names.
+type, extension methods, and UDO path names.
 
 Syntax:
 

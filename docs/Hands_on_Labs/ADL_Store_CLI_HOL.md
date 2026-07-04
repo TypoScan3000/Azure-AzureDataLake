@@ -66,7 +66,7 @@ In this exercise you will list files within your Data Lake Store account, you'll
 2. Create a new file within the root directory of your Data Lake Store account.
       * Use the command ``azure datalake store filesystem create``.
 
-3. Add content to to the newly created file. 
+3. Add content to the newly created file. 
       * Use the command ``azure datalake store filesystem addcontent``.
 
 # Exercise 3: Reading data from Data Lake Store:
